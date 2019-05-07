@@ -1,4 +1,4 @@
-My key interests:
-* Machine learning models
-* Process Automation
-* Agile way of working
+# wiki for useful information
+
+## PyPI - Official Python Package Index -Python libraries: https://pypi.org/
+
