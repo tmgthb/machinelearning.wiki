@@ -8,8 +8,7 @@
 
 # PYTHON APIs
 
-* https://www.tensorflow.org/
-* https://pytorch.org/
+* See list: 
 
 # MACHINE LEARNING RESOURCES
 
