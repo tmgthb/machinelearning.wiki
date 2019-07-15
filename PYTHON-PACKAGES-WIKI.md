@@ -1,6 +1,6 @@
 # PYTHON API****
 
-Search of Python APIs: https://pypi.org/
+Search of Python Packages via Python Package Index: https://pypi.org/
 
 **Web development**
 * Flask
