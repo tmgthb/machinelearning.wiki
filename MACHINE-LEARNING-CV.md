@@ -5,7 +5,15 @@
 ## Kaggle
 * [Teemu's Kaggle account](https://www.kaggle.com/tmkggl)
 
-## APIs applied
-* [Wiki-section on APIs](https://github.com/tmgthb/machinelearning/wiki/Python-APIs)
+## My machine learning expertise
+
+**Logistic regression**
+
+**Neural Networks**
+
+**Web applications**
+
+**Other**
+
 
 
