@@ -8,12 +8,19 @@
 ## My machine learning expertise
 
 **Logistic regression**
+* XGBOOST
 
 **Neural Networks**
+* Pytorch
+* Tensorflow
 
 **Web applications**
+* Flask
+* JSON
 
 **Other**
+* Foursquare
+* Folium
 
 
 
